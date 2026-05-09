@@ -1,0 +1,86 @@
+{
+  "fetched_at": "2026-05-08T09:22:00.560706+00:00",
+  "sources": [
+    {
+      "id": "L1",
+      "kind": "jsonlog",
+      "url": "",
+      "filename": "falcon-events.json",
+      "sha256": "f88fb2299102d91581989d8a46e3098d709891c75553ce039306b398de78fbc1",
+      "fetched_via": "synthetic",
+      "bytes": 13902
+    },
+    {
+      "id": "M1",
+      "kind": "pdf",
+      "url": "https://www.crowdstrike.com/wp-content/uploads/2024/08/Channel-File-291-Incident-Root-Cause-Analysis-08.06.2024.pdf",
+      "filename": "crowdstrike-rca-full.pdf",
+      "sha256": "740e8428c6db97a42d38975492712e4714173d2cdbe920942fa7907dc5a68a23",
+      "fetched_via": "direct",
+      "bytes": 179183
+    },
+    {
+      "id": "M2",
+      "kind": "pdf",
+      "url": "https://www.crowdstrike.com/wp-content/uploads/2024/08/Executive-Summary_Root-Cause-Analysis_Channel-File-291.pdf",
+      "filename": "crowdstrike-rca-executive-summary.pdf",
+      "sha256": "7418ad742885ebedc3e0c444f5bddaa5d49456d33ce99abdd34752761cd08e40",
+      "fetched_via": "direct",
+      "bytes": 156405
+    },
+    {
+      "id": "M3",
+      "kind": "pdf",
+      "url": "https://homeland.house.gov/wp-content/uploads/2024/09/2024-09-24-HRG-CIP-Testimony-Meyers.pdf",
+      "filename": "meyers-testimony-homeland-security.pdf",
+      "sha256": "1f04d48bcacab1102cb0cdcdc368b1a90bd6493c1659395b7311ce25e0f56562",
+      "fetched_via": "direct",
+      "bytes": 274686
+    },
+    {
+      "id": "M4",
+      "kind": "web",
+      "url": "https://www.microsoft.com/en-us/security/blog/2024/07/27/windows-security-best-practices-for-integrating-and-managing-security-tools/",
+      "filename": "microsoft-security-blog-weston.html",
+      "sha256": "95094d4fd1261893fa688240ded67f107303f00071feec10e092ea4a59374bfe",
+      "fetched_via": "direct",
+      "bytes": 318249
+    },
+    {
+      "id": "M5",
+      "kind": "web",
+      "url": "https://www.cisa.gov/news-events/alerts/2024/07/19/widespread-it-outage-due-crowdstrike-update",
+      "filename": "cisa-advisory.html",
+      "sha256": "d5694f2a77728b1ce96af89a3eea262786b625be6dfd11e3f9ea92355147bc6c",
+      "fetched_via": "direct",
+      "bytes": 59273
+    },
+    {
+      "id": "M6",
+      "kind": "web",
+      "url": "https://en.wikipedia.org/wiki/2024_CrowdStrike-related_IT_outages",
+      "filename": "wikipedia-crowdstrike-outages.html",
+      "sha256": "de073cb2b3e262abca7bc82d0cc35db5066e604aaefcbae77598114bff50bfb6",
+      "fetched_via": "direct",
+      "bytes": 725240
+    },
+    {
+      "id": "M7",
+      "kind": "web",
+      "url": "https://www.crowdstrike.com/en-us/blog/falcon-content-update-preliminary-post-incident-report/",
+      "filename": "crowdstrike-preliminary-pir.html",
+      "sha256": "3ab403c7041b44246a5a593b119fb3d9f3dcae2d5117796b2d1fda16d2304096",
+      "fetched_via": "direct",
+      "bytes": 181442
+    },
+    {
+      "id": "M8",
+      "kind": "web",
+      "url": "https://www.techtarget.com/whatis/feature/Explaining-the-largest-IT-outage-in-history-and-whats-next",
+      "filename": "techtarget-crowdstrike-retrospective.html",
+      "sha256": "5efcdfb96c466fbcc96c571b5c3d5fcd31016558a3836fd437d685c518002e9e",
+      "fetched_via": "direct",
+      "bytes": 407310
+    }
+  ]
+}

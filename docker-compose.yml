@@ -1,0 +1,41 @@
+services:
+  synth:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: multi-agent-synth:latest
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - DEFAULT_MODEL=${DEFAULT_MODEL:-claude-opus-4-7}
+      # Set CACHE_BACKEND=redis to swap DiskCache for the Redis adapter.
+      # Default is diskcache (SQLite-backed, zero-ops).
+      - CACHE_BACKEND=${CACHE_BACKEND:-diskcache}
+      - REDIS_URL=${REDIS_URL:-redis://redis:6379/0}
+    volumes:
+      # Source corpus mounted read-only. Download with `make fetch` before first run.
+      - ./data/sources:/app/data/sources:ro
+      # Pipeline outputs (reports, traces, audit JSON) written here.
+      - ./data/runs:/app/data/runs
+      # DiskCache SQLite store. Survives container restarts.
+      - ./data/cache:/app/data/cache
+    command: ["run", "--mock-llm"]
+    depends_on:
+      redis:
+        condition: service_healthy
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+volumes:
+  redis-data:

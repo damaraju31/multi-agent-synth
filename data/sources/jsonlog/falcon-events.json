@@ -1,0 +1,467 @@
+{
+  "_notice": "SYNTHETIC DATA. Illustrative only. Field names inspired by CrowdStrike 2024-07-19 RCA (channel file 291, IPC template, csagent.sys). Not real telemetry.",
+  "generated_at": "2024-07-19T09:00:00Z",
+  "incident_window_utc": "2024-07-19T04:00:00Z / 2024-07-19T08:00:00Z",
+  "event_count": 51,
+  "events": [
+    {
+      "event_id": "evt_0037",
+      "event_type": "channel_file_delivery",
+      "timestamp": "2024-07-19T04:00:53Z",
+      "host_id": "host_vwx234",
+      "channel_file_id": 291,
+      "template_type": "IPC",
+      "delivery_status": "rolled_back",
+      "bytes": 39936
+    },
+    {
+      "event_id": "evt_0042",
+      "event_type": "falcon_sensor_status",
+      "timestamp": "2024-07-19T04:05:19Z",
+      "host_id": "host_vwx234",
+      "sensor_version": "7.11.0",
+      "status": "crashed"
+    },
+    {
+      "event_id": "evt_0001",
+      "event_type": "channel_file_delivery",
+      "timestamp": "2024-07-19T04:06:49Z",
+      "host_id": "host_def456",
+      "channel_file_id": 291,
+      "template_type": "IPC",
+      "delivery_status": "rolled_back",
+      "bytes": 39936
+    },
+    {
+      "event_id": "evt_0015",
+      "event_type": "falcon_sensor_status",
+      "timestamp": "2024-07-19T04:12:30Z",
+      "host_id": "host_def456",
+      "sensor_version": "7.10.0",
+      "status": "crashed"
+    },
+    {
+      "event_id": "evt_0024",
+      "event_type": "falcon_sensor_status",
+      "timestamp": "2024-07-19T04:18:04Z",
+      "host_id": "host_mno345",
+      "sensor_version": "7.10.0",
+      "status": "rolled_back"
+    },
+    {
+      "event_id": "evt_0003",
+      "event_type": "falcon_sensor_status",
+      "timestamp": "2024-07-19T04:23:44Z",
+      "host_id": "host_yza567",
+      "sensor_version": "7.11.1",
+      "status": "running"
+    },
+    {
+      "event_id": "evt_0004",
+      "event_type": "channel_file_delivery",
+      "timestamp": "2024-07-19T04:25:35Z",
+      "host_id": "host_abc123",
+      "channel_file_id": 291,
+      "template_type": "IPC",
+      "delivery_status": "delivered",
+      "bytes": 39936
+    },
+    {
+      "event_id": "evt_0018",
+      "event_type": "falcon_sensor_status",
+      "timestamp": "2024-07-19T04:44:24Z",
+      "host_id": "host_pqr678",
+      "sensor_version": "7.09.0",
+      "status": "crashed"
+    },
+    {
+      "event_id": "evt_0025",
+      "event_type": "channel_file_delivery",
+      "timestamp": "2024-07-19T04:58:03Z",
+      "host_id": "host_pqr678",
+      "channel_file_id": 291,
+      "template_type": "IPC",
+      "delivery_status": "rolled_back",
+      "bytes": 39936
+    },
+    {
+      "event_id": "evt_0009",
+      "event_type": "falcon_sensor_status",
+      "timestamp": "2024-07-19T04:58:47Z",
+      "host_id": "host_ghi789",
+      "sensor_version": "7.09.0",
+      "status": "running"
+    },
+    {
+      "event_id": "evt_0029",
+      "event_type": "bsod_event",
+      "timestamp": "2024-07-19T04:59:53Z",
+      "host_id": "host_pqr678",
+      "stop_code": "0xDEADDEAD",
+      "faulting_module": "win32k.sys",
+      "minidump_path": "C:\\Windows\\Minidump\\071924-74686-01.dmp"
+    },
+    {
+      "event_id": "evt_0022",
+      "event_type": "channel_file_delivery",
+      "timestamp": "2024-07-19T04:59:58Z",
+      "host_id": "host_yza567",
+      "channel_file_id": 291,
+      "template_type": "IPC",
+      "delivery_status": "rolled_back",
+      "bytes": 39936
+    },
+    {
+      "event_id": "evt_0002",
+      "event_type": "bsod_event",
+      "timestamp": "2024-07-19T05:00:57Z",
+      "host_id": "host_jkl012",
+      "stop_code": "0xDEADDEAD",
+      "faulting_module": "win32k.sys",
+      "minidump_path": "C:\\Windows\\Minidump\\071924-23434-01.dmp"
+    },
+    {
+      "event_id": "evt_0023",
+      "event_type": "bsod_event",
+      "timestamp": "2024-07-19T05:02:32Z",
+      "host_id": "host_abc123",
+      "stop_code": "0x00000050",
+      "faulting_module": "ntoskrnl.exe",
+      "minidump_path": "C:\\Windows\\Minidump\\071924-62581-01.dmp"
+    },
+    {
+      "event_id": "evt_0043",
+      "event_type": "channel_file_delivery",
+      "timestamp": "2024-07-19T05:05:23Z",
+      "host_id": "host_mno345",
+      "channel_file_id": 291,
+      "template_type": "IPC",
+      "delivery_status": "delivered",
+      "bytes": 39936
+    },
+    {
+      "event_id": "evt_0027",
+      "event_type": "falcon_sensor_status",
+      "timestamp": "2024-07-19T05:07:20Z",
+      "host_id": "host_ghi789",
+      "sensor_version": "7.09.0",
+      "status": "rolled_back"
+    },
+    {
+      "event_id": "evt_0050",
+      "event_type": "bsod_event",
+      "timestamp": "2024-07-19T05:07:41Z",
+      "host_id": "host_def456",
+      "stop_code": "0xDEADDEAD",
+      "faulting_module": "csagent.sys",
+      "minidump_path": "C:\\Windows\\Minidump\\071924-54313-01.dmp"
+    },
+    {
+      "event_id": "evt_0007",
+      "event_type": "channel_file_delivery",
+      "timestamp": "2024-07-19T05:15:57Z",
+      "host_id": "host_bcd890",
+      "channel_file_id": 291,
+      "template_type": "IPC",
+      "delivery_status": "delivered",
+      "bytes": 39936
+    },
+    {
+      "event_id": "evt_0014",
+      "event_type": "bsod_event",
+      "timestamp": "2024-07-19T05:20:03Z",
+      "host_id": "host_yza567",
+      "stop_code": "0x0000007E",
+      "faulting_module": "win32k.sys",
+      "minidump_path": "C:\\Windows\\Minidump\\071924-35203-01.dmp"
+    },
+    {
+      "event_id": "evt_0036",
+      "event_type": "falcon_sensor_status",
+      "timestamp": "2024-07-19T05:20:08Z",
+      "host_id": "host_def456",
+      "sensor_version": "7.11.1",
+      "status": "running"
+    },
+    {
+      "event_id": "evt_0013",
+      "event_type": "channel_file_delivery",
+      "timestamp": "2024-07-19T05:43:21Z",
+      "host_id": "host_def456",
+      "channel_file_id": 291,
+      "template_type": "IPC",
+      "delivery_status": "delivered",
+      "bytes": 39936
+    },
+    {
+      "event_id": "evt_0010",
+      "event_type": "channel_file_delivery",
+      "timestamp": "2024-07-19T05:43:44Z",
+      "host_id": "host_def456",
+      "channel_file_id": 291,
+      "template_type": "IPC",
+      "delivery_status": "delivered",
+      "bytes": 39936
+    },
+    {
+      "event_id": "evt_0017",
+      "event_type": "bsod_event",
+      "timestamp": "2024-07-19T05:43:47Z",
+      "host_id": "host_def456",
+      "stop_code": "0x0000007E",
+      "faulting_module": "ntoskrnl.exe",
+      "minidump_path": "C:\\Windows\\Minidump\\071924-93320-01.dmp"
+    },
+    {
+      "event_id": "evt_0006",
+      "event_type": "falcon_sensor_status",
+      "timestamp": "2024-07-19T05:54:33Z",
+      "host_id": "host_yza567",
+      "sensor_version": "7.10.0",
+      "status": "crashed"
+    },
+    {
+      "event_id": "evt_0028",
+      "event_type": "channel_file_delivery",
+      "timestamp": "2024-07-19T05:56:59Z",
+      "host_id": "host_bcd890",
+      "channel_file_id": 291,
+      "template_type": "IPC",
+      "delivery_status": "rolled_back",
+      "bytes": 39936
+    },
+    {
+      "event_id": "evt_0049",
+      "event_type": "channel_file_delivery",
+      "timestamp": "2024-07-19T05:59:37Z",
+      "host_id": "host_pqr678",
+      "channel_file_id": 291,
+      "template_type": "IPC",
+      "delivery_status": "rolled_back",
+      "bytes": 39936
+    },
+    {
+      "event_id": "evt_0021",
+      "event_type": "falcon_sensor_status",
+      "timestamp": "2024-07-19T06:06:13Z",
+      "host_id": "host_ghi789",
+      "sensor_version": "7.11.1",
+      "status": "crashed"
+    },
+    {
+      "event_id": "evt_0033",
+      "event_type": "falcon_sensor_status",
+      "timestamp": "2024-07-19T06:07:48Z",
+      "host_id": "host_bcd890",
+      "sensor_version": "7.09.0",
+      "status": "rolled_back"
+    },
+    {
+      "event_id": "evt_0005",
+      "event_type": "bsod_event",
+      "timestamp": "2024-07-19T06:17:59Z",
+      "host_id": "host_jkl012",
+      "stop_code": "0x00000050",
+      "faulting_module": "win32k.sys",
+      "minidump_path": "C:\\Windows\\Minidump\\071924-36062-01.dmp"
+    },
+    {
+      "event_id": "evt_0047",
+      "event_type": "bsod_event",
+      "timestamp": "2024-07-19T06:24:05Z",
+      "host_id": "host_mno345",
+      "stop_code": "0x0000003B",
+      "faulting_module": "csagent.sys",
+      "minidump_path": "C:\\Windows\\Minidump\\071924-80686-01.dmp"
+    },
+    {
+      "event_id": "evt_0046",
+      "event_type": "channel_file_delivery",
+      "timestamp": "2024-07-19T06:30:07Z",
+      "host_id": "host_vwx234",
+      "channel_file_id": 291,
+      "template_type": "IPC",
+      "delivery_status": "delivered",
+      "bytes": 39936
+    },
+    {
+      "event_id": "evt_0051",
+      "event_type": "falcon_sensor_status",
+      "timestamp": "2024-07-19T06:40:38Z",
+      "host_id": "host_abc123",
+      "sensor_version": "7.10.0",
+      "status": "rolled_back"
+    },
+    {
+      "event_id": "evt_0032",
+      "event_type": "bsod_event",
+      "timestamp": "2024-07-19T06:42:51Z",
+      "host_id": "host_stu901",
+      "stop_code": "0x00000050",
+      "faulting_module": "ntoskrnl.exe",
+      "minidump_path": "C:\\Windows\\Minidump\\071924-60019-01.dmp"
+    },
+    {
+      "event_id": "evt_0020",
+      "event_type": "bsod_event",
+      "timestamp": "2024-07-19T06:46:20Z",
+      "host_id": "host_def456",
+      "stop_code": "0xDEADDEAD",
+      "faulting_module": "win32k.sys",
+      "minidump_path": "C:\\Windows\\Minidump\\071924-42087-01.dmp"
+    },
+    {
+      "event_id": "evt_0031",
+      "event_type": "channel_file_delivery",
+      "timestamp": "2024-07-19T06:51:20Z",
+      "host_id": "host_ghi789",
+      "channel_file_id": 291,
+      "template_type": "IPC",
+      "delivery_status": "delivered",
+      "bytes": 39936
+    },
+    {
+      "event_id": "evt_0026",
+      "event_type": "bsod_event",
+      "timestamp": "2024-07-19T06:55:32Z",
+      "host_id": "host_stu901",
+      "stop_code": "0x0000003B",
+      "faulting_module": "csagent.sys",
+      "minidump_path": "C:\\Windows\\Minidump\\071924-44718-01.dmp"
+    },
+    {
+      "event_id": "evt_0019",
+      "event_type": "channel_file_delivery",
+      "timestamp": "2024-07-19T07:03:00Z",
+      "host_id": "host_jkl012",
+      "channel_file_id": 291,
+      "template_type": "IPC",
+      "delivery_status": "rolled_back",
+      "bytes": 39936
+    },
+    {
+      "event_id": "evt_0034",
+      "event_type": "channel_file_delivery",
+      "timestamp": "2024-07-19T07:05:45Z",
+      "host_id": "host_abc123",
+      "channel_file_id": 291,
+      "template_type": "IPC",
+      "delivery_status": "delivered",
+      "bytes": 39936
+    },
+    {
+      "event_id": "evt_0008",
+      "event_type": "bsod_event",
+      "timestamp": "2024-07-19T07:10:38Z",
+      "host_id": "host_ghi789",
+      "stop_code": "0x0000003B",
+      "faulting_module": "ntoskrnl.exe",
+      "minidump_path": "C:\\Windows\\Minidump\\071924-46421-01.dmp"
+    },
+    {
+      "event_id": "evt_0048",
+      "event_type": "falcon_sensor_status",
+      "timestamp": "2024-07-19T07:14:40Z",
+      "host_id": "host_jkl012",
+      "sensor_version": "7.09.0",
+      "status": "crashed"
+    },
+    {
+      "event_id": "evt_0012",
+      "event_type": "falcon_sensor_status",
+      "timestamp": "2024-07-19T07:19:15Z",
+      "host_id": "host_abc123",
+      "sensor_version": "7.11.1",
+      "status": "rolled_back"
+    },
+    {
+      "event_id": "evt_0035",
+      "event_type": "bsod_event",
+      "timestamp": "2024-07-19T07:25:02Z",
+      "host_id": "host_yza567",
+      "stop_code": "0x0000007E",
+      "faulting_module": "win32k.sys",
+      "minidump_path": "C:\\Windows\\Minidump\\071924-54587-01.dmp"
+    },
+    {
+      "event_id": "evt_0030",
+      "event_type": "falcon_sensor_status",
+      "timestamp": "2024-07-19T07:26:22Z",
+      "host_id": "host_def456",
+      "sensor_version": "7.11.0",
+      "status": "running"
+    },
+    {
+      "event_id": "evt_0045",
+      "event_type": "falcon_sensor_status",
+      "timestamp": "2024-07-19T07:27:41Z",
+      "host_id": "host_def456",
+      "sensor_version": "7.10.0",
+      "status": "running"
+    },
+    {
+      "event_id": "evt_0038",
+      "event_type": "bsod_event",
+      "timestamp": "2024-07-19T07:28:03Z",
+      "host_id": "host_yza567",
+      "stop_code": "0xDEADDEAD",
+      "faulting_module": "win32k.sys",
+      "minidump_path": "C:\\Windows\\Minidump\\071924-23947-01.dmp"
+    },
+    {
+      "event_id": "evt_0040",
+      "event_type": "channel_file_delivery",
+      "timestamp": "2024-07-19T07:28:12Z",
+      "host_id": "host_pqr678",
+      "channel_file_id": 291,
+      "template_type": "IPC",
+      "delivery_status": "delivered",
+      "bytes": 39936
+    },
+    {
+      "event_id": "evt_0041",
+      "event_type": "bsod_event",
+      "timestamp": "2024-07-19T07:32:37Z",
+      "host_id": "host_yza567",
+      "stop_code": "0x00000050",
+      "faulting_module": "win32k.sys",
+      "minidump_path": "C:\\Windows\\Minidump\\071924-52487-01.dmp"
+    },
+    {
+      "event_id": "evt_0039",
+      "event_type": "falcon_sensor_status",
+      "timestamp": "2024-07-19T07:49:49Z",
+      "host_id": "host_mno345",
+      "sensor_version": "7.10.0",
+      "status": "running"
+    },
+    {
+      "event_id": "evt_0011",
+      "event_type": "bsod_event",
+      "timestamp": "2024-07-19T07:51:25Z",
+      "host_id": "host_pqr678",
+      "stop_code": "0x0000007E",
+      "faulting_module": "win32k.sys",
+      "minidump_path": "C:\\Windows\\Minidump\\071924-44671-01.dmp"
+    },
+    {
+      "event_id": "evt_0016",
+      "event_type": "channel_file_delivery",
+      "timestamp": "2024-07-19T07:53:33Z",
+      "host_id": "host_def456",
+      "channel_file_id": 291,
+      "template_type": "IPC",
+      "delivery_status": "delivered",
+      "bytes": 39936
+    },
+    {
+      "event_id": "evt_0044",
+      "event_type": "bsod_event",
+      "timestamp": "2024-07-19T07:59:45Z",
+      "host_id": "host_jkl012",
+      "stop_code": "0x00000050",
+      "faulting_module": "csagent.sys",
+      "minidump_path": "C:\\Windows\\Minidump\\071924-73699-01.dmp"
+    }
+  ]
+}

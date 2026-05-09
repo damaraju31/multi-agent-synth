@@ -1,0 +1,59 @@
+{
+  "run_id": "reference_run_a",
+  "stop_after": null,
+  "total_chunks": 184,
+  "total_claims": 1218,
+  "n_clusters": 373,
+  "n_supported": 339,
+  "n_contradicted": 34,
+  "n_nei": 0,
+  "retry_round": 1,
+  "elapsed_seconds": 901.2269630432129,
+  "cost": {
+    "total_usd": 0.44779589999999997,
+    "calls": 1064,
+    "by_model": {
+      "gemini/gemini-2.5-flash": {
+        "calls": 1058,
+        "cost_usd": 0.0180039
+      },
+      "claude-sonnet-4-6": {
+        "calls": 6,
+        "cost_usd": 0.429792
+      }
+    },
+    "by_role": {
+      "researcher": {
+        "calls": 258,
+        "cost_usd": 0.0
+      },
+      "reconciler_merge": {
+        "calls": 181,
+        "cost_usd": 0.0
+      },
+      "critic_judge": {
+        "calls": 618,
+        "cost_usd": 0.0
+      },
+      "synthesizer_outline": {
+        "calls": 1,
+        "cost_usd": 0.0180039
+      },
+      "synthesizer_render": {
+        "calls": 6,
+        "cost_usd": 0.429792
+      }
+    },
+    "cache_hits": 1057
+  },
+  "citation_validation": {
+    "validation_passed": true,
+    "n_markers": 104,
+    "n_unknown": 0,
+    "unknown_markers": [],
+    "n_chunks_in_pool": 184,
+    "n_chunks_cited": 104,
+    "n_chunks_unused": 80,
+    "drift_warnings": []
+  }
+}

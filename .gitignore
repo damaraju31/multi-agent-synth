@@ -1,0 +1,46 @@
+# Python artifacts
+__pycache__/
+*.py[oc]
+*.pyd
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment / secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Runtime output (generated; only the canonical reference run is committed)
+data/runs/*
+!data/runs/reference_run_a/
+!data/runs/reference_run_b/
+data/cache/
+**/.diskcache/
+
+# Downloaded source corpus (large, re-fetched via `make fetch` against the
+# pinned SHA-256 manifest). Manifest, synthetic JSON log, and `.gitkeep`
+# files are committed.
+data/sources/pdf/*.pdf
+data/sources/web/*.html
+
+# Tool caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

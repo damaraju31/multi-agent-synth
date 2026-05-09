@@ -1,0 +1,32 @@
+# Version control
+.git/
+.gitignore
+
+# Python artifacts
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Tooling caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Runtime output (mounted as volumes at runtime)
+data/runs/
+data/cache/
+
+# Source corpus content (PDFs and HTML — mounted from host; keep only the
+# manifest and the synthetic JSON log inside the image)
+data/sources/pdf/
+data/sources/web/
+
+# Secrets — never bake these into the image
+.env
+.env.*
+
+# OS noise
+.DS_Store
+Thumbs.db

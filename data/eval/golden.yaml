@@ -1,0 +1,74 @@
+# 10 ground-truth facts hand-extracted from the CrowdStrike corpus.
+#
+# Each entry:
+#   id:                   short identifier
+#   text:                 canonical statement of the fact
+#   expected_chunk_ids:   chunk_ids whose text supports this fact
+#                         (at least one must appear as a [^cN] marker in report.md
+#                          for the fact to count as "recalled")
+#
+# chunk_ids are real IDs produced by `make run --mock-llm` over the pinned corpus.
+# Verified by inspecting data/runs/demo/chunks.jsonl on 2026-05-08.
+
+facts:
+  - id: G1
+    text: "Channel File 291 was the content update that caused the incident on 2024-07-19."
+    expected_chunk_ids:
+      - "M1::p1::seg0"
+      - "L1::evt_0037"
+      - "M7::seg4"
+
+  - id: G2
+    text: "The Content Interpreter attempted to access the 21st input value, but the template specified only 20 fields, producing an out-of-bounds memory read."
+    expected_chunk_ids:
+      - "M1::p2::seg1"
+      - "M1::p3::seg0"
+
+  - id: G3
+    text: "The crash manifested as PAGE_FAULT_IN_NONPAGED_AREA, implicating csagent.sys as the faulting kernel-mode driver."
+    expected_chunk_ids:
+      - "M1::p9::seg0"
+      - "M1::p10::seg0"
+
+  - id: G4
+    text: "Affected hosts ran Falcon sensor version 7.11 or above on Windows."
+    expected_chunk_ids:
+      - "M1::p4::seg0"
+      - "M1::p1::seg0"
+
+  - id: G5
+    text: "CrowdStrike issued a rollback of the channel file delivery following the incident."
+    expected_chunk_ids:
+      - "L1::evt_0037"
+      - "M7::seg4"
+      - "M1::p6::seg0"
+
+  - id: G6
+    text: "The Preliminary Post Incident Review (PIR) was the first official CrowdStrike statement on the incident cause."
+    expected_chunk_ids:
+      - "M7::seg0"
+      - "M7::seg1"
+
+  - id: G7
+    text: "The IPC Template Type field count was not validated at sensor compile time, which allowed the malformed template instance to pass through the Content Validation System."
+    expected_chunk_ids:
+      - "M1::p3::seg0"
+      - "M1::p2::seg0"
+
+  - id: G8
+    text: "Microsoft published a blog post arguing that kernel-mode driver access by security tools creates systemic stability risk."
+    expected_chunk_ids:
+      - "M4::seg0"
+      - "M4::seg1"
+
+  - id: G9
+    text: "CISA issued an advisory on the widespread IT outage caused by the CrowdStrike update."
+    expected_chunk_ids:
+      - "M5::seg0"
+      - "M5::seg1"
+
+  - id: G10
+    text: "The outage was experienced worldwide, reflecting the global deployment of Windows and CrowdStrike software across enterprise customers."
+    expected_chunk_ids:
+      - "M6::seg3"
+      - "M6::seg0"

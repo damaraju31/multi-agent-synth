@@ -1,0 +1,96 @@
+[project]
+name = "multi-agent-synth"
+version = "0.1.0"
+description = "Multi-agent fact-verifying report synthesizer for the CrowdStrike 2024 incident."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    # Core
+    "langgraph>=1.0.0",
+    "langgraph-checkpoint-sqlite>=3.0.3",
+    "langchain-core",
+    "pydantic>=2",
+    "pydantic-settings",
+    "instructor",
+    "typer",
+    "rich",
+    "python-dotenv",
+    # LLM providers
+    "anthropic",
+    "openai",
+    "google-genai",
+    "litellm~=1.83",
+    # Ingest
+    "pymupdf4llm",
+    "trafilatura",
+    "httpx",
+    "jsonpath-ng",
+    # ML
+    "sentence-transformers",
+    "scikit-learn>=1.4",
+    "transformers>=4.40,<5.0",
+    "torch",
+    "numpy<2.0",
+    # Cache
+    "diskcache",
+    "redis",
+    # Eval
+    "pyyaml",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "ruff",
+    "mypy",
+    "types-pyyaml>=6.0.12.20260508",
+]
+
+[project.scripts]
+multi-agent-synth = "multi_agent_synth.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+# torch does not yet publish wheels for macosx_26_0; use the arm64 wheel on Apple Silicon
+# and the x86_64 wheel on Intel Macs via the macOS 11.0 ABI
+required-environments = [
+    "sys_platform == 'darwin' and platform_machine == 'arm64'",
+    "sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "sys_platform == 'linux'",
+    "sys_platform == 'win32'",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "W"]
+ignore = [
+    "E501",  # line too long — pre-existing in Blocks A-F; fix is a separate cleanup pass
+]
+
+[tool.mypy]
+python_version = "3.12"
+strict_optional = true
+warn_unused_ignores = false   # pre-existing type: ignore comments vary across mypy versions
+disallow_untyped_defs = true
+
+[[tool.mypy.overrides]]
+# Third-party libraries without stub packages or py.typed markers
+module = [
+    "pymupdf4llm",
+    "jsonpath_ng",
+    "jsonpath_ng.ext",
+    "diskcache",
+    "litellm",
+]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
